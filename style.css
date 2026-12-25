@@ -32,3 +32,21 @@ footer {
     position: sticky;
 }
 h1, h2, p, summary { text-shadow: 0 0 10px gold; }
+.left {
+    
+    width: 200px;
+    margin: 20px;
+}
+
+.right {
+    
+    width: 200px;
+    margin: 20px;
+}
+
+h2 {
+    clear: both;
+}
+
+
+
