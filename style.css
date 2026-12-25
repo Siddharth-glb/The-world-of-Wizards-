@@ -1,0 +1,34 @@
+body {
+    font-family: "Tangerine", cursive;
+    font-size: 28px;
+    margin: 0;
+    text-align: center;
+    color: #f5e6c8;
+    background: #14051a;
+
+}
+header {
+    padding: 20px;
+    text-align: center;
+    background: #4e084b;
+    
+}
+header a {
+    color: gold;
+    margin: 10px;
+    font-size: 30px;
+}
+
+header a:hover {
+    color: white;
+}
+footer {
+    bottom: 0;
+    width: 100%;
+ 
+    text-align: center;
+    background: #470550;
+    color: gold;
+    position: sticky;
+}
+h1, h2, p, summary { text-shadow: 0 0 10px gold; }
